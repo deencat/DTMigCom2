@@ -8,6 +8,16 @@ frontend/.env.local
 # MCP configuration with secrets (use mcp.json.template)
 .cursor/mcp.json
 
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
 # Node modules
 node_modules/
 
