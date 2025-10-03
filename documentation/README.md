@@ -267,7 +267,8 @@ Replace manual migration coordination (spreadsheets, email chains, constant comm
 2. Review **Database Design** section for schema
 3. Check **API Design** section for endpoints
 4. Reference **UI-Wireframes-MVP.md** for frontend screens
-5. Follow **Implementation-Roadmap-MVP.md** week-by-week
+5. Follow **PROJECT-MANAGEMENT-PLAN.md** for timeline and tasks
+6. **Start here:** Follow **SETUP-GUIDE.md** for development environment setup (Hybrid approach)
 
 ### For Designers:
 1. Read **UI-Wireframes-MVP.md** for all screen designs
